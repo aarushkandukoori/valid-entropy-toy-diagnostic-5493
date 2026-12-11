@@ -1,0 +1,14 @@
+{
+  "t_peak_heff": 0.5623,
+  "heff_peak": 0.4488,
+  "hseq_at_heff_peak": 3.516,
+  "pvalid_at_heff_peak": 0.3405,
+  "hseq_at_tmax": 8.29,
+  "heff_at_tmax": 0.01963,
+  "pvalid_at_tmax": 0.002541,
+  "t_peak_distinct_correct": 0.5623,
+  "distinct_correct_peak": 1.349,
+  "distinct_all_at_tmax": 15.97,
+  "top_valid_p_L2": 0.3463,
+  "top_valid_p_L32": 6.385e-05
+}
